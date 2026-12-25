@@ -1,0 +1,107 @@
+# World Destruction League: WarJetz decompilation (USA)
+
+A byte-matching decompilation of **World Destruction League: WarJetz** (3DO, 2001), PlayStation 2, SLUS-20007. The executable has debug info in stabs, so types, names, source files and lines are the originals.
+The game's own code (`src/code/`) was built unoptimised. 3DO's library and renderer (`src/tech/`), which are part of the program, were built with `-O2`.
+The [European release](https://github.com/lemiur/warjetz-europe-decomp) is decompiled as well. It has the same library, and differs in 84 of the game's functions.
+
+**Progress: 5,623 of 5,631 functions** compile to the original's bytes (1,748,640 of 1,752,540 bytes, 99.78%), each copy of a header's function counted. All 256 source files are here, and the game's own code is complete, constants and variables included.
+4 more functions are assembly in the original and identical. Two functions of 3DO's library and renderer are open: `notes/open/` has the best version of each, with what differs. Two copies of a header's function can't come out; NOTES.md, "What is open", says why.
+
+NOTES.md says how the compiler was found, which odd forms the source has and why, and what is still open.
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts that stand in its code are here, because the source doesn't match without them: what the commentators say, the messages of the memory card, names of planes, levels and files,
+and messages for the developers. So are the numbers of its tables. They belong to their owners, and so does 3DO's library. This is an unofficial project, not connected with the game's developer or publisher.
+
+## Setup
+
+1. Put the disc's `SLUS_200.07` in `orig/`. SHA-1: `5044fa3e5b4020baf73748d34f89e1d1a644f2aa`. With the European release's `SLES_502.62` beside it (SHA-1 `ebd7b4eb70746555200912ed1c0d336e6169ffd1`), `near` can compare the two; nothing else needs it.
+2. Get two compilers from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers) and unpack each into a folder of its own under `~/ps2-compilers` in WSL:
+
+   | Archive | Folder | |
+   |---|---|---|
+   | `ee-gcc2.9-991111.tar.gz` | `ee-gcc2.9-991111b` | SN Systems' GCC, for Windows: the compiler |
+   | `ee-gcc2.9-991111.tar.xz` | `ee-gcc2.9-991111` | Sony's GCC, for Linux: its preprocessor and its assembler |
+
+   **Mind the names.** The names of the two archives differ only at the end, and SN's (`.tar.gz`, SHA-1 `bff7bd39ecec9d9c80f608461fc87e5757a3907c`) doesn't have the `b`. Both unpack their folders `bin`, `ee` and `lib` without a folder around them. For example:
+   `cd ~/ps2-compilers && mkdir ee-gcc2.9-991111b ee-gcc2.9-991111 && tar xf ee-gcc2.9-991111.tar.gz -C ee-gcc2.9-991111b && tar xf ee-gcc2.9-991111.tar.xz -C ee-gcc2.9-991111`, with the archives in `~/ps2-compilers`.
+   Afterwards there must be `~/ps2-compilers/ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe`, `~/ps2-compilers/ee-gcc2.9-991111/bin/ee-gcc` and `~/ps2-compilers/ee-gcc2.9-991111/ee/bin/as`.
+   For another place, change "compilers" in `config/toolchain.json`, or set `HH_COMPILERS` in both Windows and WSL. The scripts are written for Windows and run the compilers in WSL, which starts SN's Windows programs as they are; plain Linux isn't tested.
+3. `python tools/extract.py`, then `python tools/build.py --types`: all 7,147 layout checks must pass.
+4. Build the C tools with the host `gcc` in WSL: `wsl.exe -e make -C tools`. They go to `build/bin/`.
+5. `python tools/compare.py` (about a minute) must say `5623 of 5631 functions match` and end with exit code 0, and `wsl.exe -e build/bin/rules` must report 0 [match] findings. `rules` compiles some of the files itself: about 70 findings on empty `if`s mean that it didn't find the compilers in WSL.
+
+You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
+
+## Working on a function
+
+```
+python tools/show.py Pilot_Bomb                         # prototype, locals, original source lines and instructions with names
+python tools/show.py code/game/ai/pilot.c               # a file's variables and functions, in order
+python tools/compare.py --todo 20                       # the functions that aren't in src/
+python tools/compare.py                                 # the gate: build what changed and compare everything
+```
+
+The C tools run in WSL. From PowerShell or Git Bash, put `wsl.exe -e` in front:
+
+```
+build/bin/draft Pilot_Bomb                              # a first draft in C, for code/ only; also FILE.c, or all -o DIR
+build/bin/match Pilot_Bomb                              # compile, compare, and show what differs by statement (-a: every instruction)
+build/bin/match code/game/ai/pilot.c                    # one line for each function in the file
+build/bin/near Pilot_Bomb                               # near-twins in this game and in the European release
+build/bin/rules                                         # check src/ against the source rules (exit code 1: a [match] rule is broken)
+```
+
+- To try something, copy `src/` to another folder, for example `build/try`, change it there, and use `match -s build/try NAME`. The function of a file in `notes/open/` goes into the source file that its first line names, with the headers that it lists.
+- Below a MATCH, `structure:` means that the bytes are right but the original was written in another form. Missing braces and line breaks are layout.
+- `DECLARE` lines are about variables: size, contents, static or not. `CONSTANTS` lines, only from `compare.py`, are about the constants of a file as a whole, and about variables that it lacks.
+- In a draft, `??` marks something it doesn't express. `bash tools/draft_measure.sh`, from Git Bash, drafts and compares everything: 3,429 functions match as they come out.
+- To use another source folder: `match -s DIR`; `HH_SRC` for `near` and `rules`; `HH_SRC` and `HH_BUILD` for `compare.py`. `HH_JOBS` is the number of files that are compiled at once.
+
+A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares the same static variables.
+It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
+
+**Functions of headers:** a `static inline` function of a header is in the program once for each file that emits it. The tools count every copy, so the totals of `compare.py` (5,631) are larger than the number of different functions (3,133).
+
+## Compiler
+
+| | |
+|---|---|
+| Compiler | SN Systems' `2.9-ee-991111b/r4`, C, without any workaround |
+| Preprocessor and assembler | those of Sony's `ee-gcc 2.9-991111` |
+| Flags | `-O0 -g -G0 -fno-builtin`; assembler `-g -G0` |
+| `-O2` in place of `-O0` | everything in `src/tech/` |
+| Include folders | `code`, `tech/3DOLibrary`, `tech/render` |
+
+NOTES.md, "The compiler", has the evidence.
+
+## Layout
+
+| Path | |
+|---|---|
+| `src/code/`, `src/tech/` | the decompiled C, in the original's folders: the game, and 3DO's library and renderer. The headers that have functions stand there, too. 25 files have no name in the debug info; they are `unnamed/unitNNN.c` |
+| `include/types.h`, `constants.h`, `functions.h`, `globals.h`, `romfile.h` | generated from the debug info; don't edit |
+| `include/library.h` | the library functions that the game calls, and macros. Written by hand |
+| `config/toolchain.json`, `config/game.json` | the compiler settings; the executable |
+| `config/original_asm.csv`, `config/lost_constants.csv` | written by hand: functions that are assembly in the original, and constants and variables of functions that the linker left out |
+| `config/`, the other files | generated lists of functions, headers, variables and symbols |
+| `tools/` | extraction, build, comparison, drafts and the rule checker. `tools/game.h` and the top of `tools/stabs.py` have what is particular to this game |
+| `docs/idioms.md` | which C gives which instructions |
+| `notes/open/` | the two functions that aren't in `src/`: each in its best form, with what is open and what was tried |
+| `NOTES.md` | what is known about the game's source and what is open |
+| `AGENTS.md` | the source rules |
+
+**Left out:** zlib 1.1, which 3DO's library uses and which is public source, and Sony's libraries, which have no debug info of this kind.
+
+## Is the comparison to be trusted?
+
+`build/bin/mutate` plants a mistake in the matching functions and compares again. A round on the finished source (2026-12-25, `mutate -s src -r 20251225`) planted 6,082 mistakes, and 5,029 of them compiled. 4,974 were noticed. The other 55, at 35 places, were read, and none is a hole:
+they compile to the same code, or change the size of a local array within its padding. NOTES.md, "Status", lists the kinds.
+
+The self-tests of the tools are in [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), where the tools come from.
+
+## Not done yet
+
+- Two functions of `src/tech/` are open.
+- The game was never run for this project. What the comments say about it comes from reading the code. A comment that begins with `guess:` isn't proved by the code either.
+- There is no link step: functions are compared one by one, and no complete executable is built.
+- The debug info doesn't name the inline functions of 3DO's headers or any macro. About 100 names of them are ours, and the comments say so.

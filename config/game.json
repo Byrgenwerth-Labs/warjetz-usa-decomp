@@ -1,0 +1,11 @@
+{
+  "name": "World Destruction League: WarJetz (USA)",
+  "exe": "SLUS_200.07",
+  "sha1": "5044fa3e5b4020baf73748d34f89e1d1a644f2aa",
+  "aligned": {
+    "tMemCard": 16
+  },
+  "aligned_why": {
+    "tMemCard": "tMemCard_ReadFile and tMemCard_WriteFile test the members _seekMode and _seekOffset with one 64-bit load, ld v0,80(a0). GCC joins the tests of two int32 members only in a type that is aligned to 8 bytes or more. 16 rather than 8 follows the library's other aligned types; the type has 112 bytes and _memCard stands at 0x395F40"
+  }
+}

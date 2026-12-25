@@ -1,0 +1,5 @@
+file,address,size,bytes,known
+tech/3DOLibrary/render/ee/draw_t.c,0x0030B5F0,32,008000c5 008000c5 008000c5 008000c5 00800045 00800045 00800045 00800045,"fixUpValues and rowValues of tDraw_EmitPrim, which the linker left out: the debug info has both with these addresses"
+tech/3DOLibrary/render/ee/texture_t.c,0x0030C730,8,00000000 00000000,"between the switch tables of _tTexture_SendToVRAM and tTexture_GetVRAMSize. Five functions stood between the two that the linker left out: tTexture_SendAsyncToVRAM, tTexture_Swizzle8, tTexture_Unswizzle8, tTexture_Swizzle and tTexture_Unswizzle"
+tech/3DOLibrary/font/ee/font_t.c,0x00311468,8,464e5432 00000000,"the text FNT2 behind FNT1, which tFont_SetTextureAndFixUp compares with a font's type. Nothing reads it"
+tech/3DOLibrary/render/ee/vudraw_t.c,0x003027D0,48,00000010 00000000 00000020 00000000 02000010 00000000 04040001 1d80016c 00000000 00000000 00000000 16000014,"stmask, v4_32 and mscal, static variables of tVUDraw_Emit2AOS, which the linker left out: the debug info has all three with these addresses. Nothing reads them"

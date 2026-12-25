@@ -1,0 +1,118 @@
+header,line,name,prototype,copies,size,address
+code/game/camera_inline.h,25,Camera_WorldPosToTrans,"void Camera_WorldPosToTrans(VECTOR *pTrans, const S20F12Vect3D *pWorldPos, const Camera *pCamera)",1,172,0x00152570
+code/game/collision.h,683,collide_CheckValidBox,u16 collide_CheckValidBox(s16 boxHandle),5,68,0x0010D848
+code/game/collision.h,706,collide_getBoxPtr,CollisionBoxStruct *collide_getBoxPtr(int boxHandle),16,68,0x00109918
+code/game/collision.h,723,Collide_getExtents,"void Collide_getExtents(int boxHandle, S20F12Vect3D *pMin, S20F12Vect3D *pMax)",1,288,0x0017A878
+code/game/collision.h,757,collide_getRegionPtr,CollisionRegionStruct *collide_getRegionPtr(void),3,48,0x00160ED8
+code/game/collision.h,777,collide_getGridListPtr,"u16 *collide_getGridListPtr(CollisionRegionStruct *pRegion, u16 gridNum, u16 gridX, u16 gridZ)",2,156,0x00160F08
+code/game/collision.h,808,collide_getBigBoxListPtr,u16 *collide_getBigBoxListPtr(CollisionRegionStruct *pRegion),2,52,0x00160FA8
+code/game/collision.h,824,Collide_UpdateBoxPosAngles,"void Collide_UpdateBoxPosAngles(u16 boxHandle, S20F12Vect3D *pPos, BtAngle heading, BtAngle pitch, BtAngle roll)",1,244,0x00160FE0
+code/game/collision.h,915,Collide_UpdateBoxBottom,"void Collide_UpdateBoxBottom(u16 boxHandle, s16 minY)",1,144,0x00188698
+code/game/collision.h,1011,Collide_GetBoxTypeMask,u32 Collide_GetBoxTypeMask(u16 boxHandle),6,112,0x001097F8
+code/game/collision.h,1059,Collide_makeBoxToCorners,"void Collide_makeBoxToCorners(u16 boxHandle, S20F12Vect3D *points)",2,136,0x001610D8
+code/game/collision.h,1161,Collide_GetBoxBottom,s16 Collide_GetBoxBottom(u16 boxHandle),1,148,0x00188728
+code/game/collision.h,1179,Collide_GetBoxTop_S20F12,S20F12 Collide_GetBoxTop_S20F12(u16 boxHandle),2,164,0x00153800
+code/game/collision.h,1197,Collide_GetBoxBottom_S20F12,S20F12 Collide_GetBoxBottom_S20F12(u16 boxHandle),2,164,0x0010D698
+code/game/collision.h,1234,Collide_GetBoxWidth_S20F12,S20F12 Collide_GetBoxWidth_S20F12(u16 boxHandle),1,192,0x001E8058
+code/game/collision.h,1256,Collide_GetBoxHeight_S20F12,S20F12 Collide_GetBoxHeight_S20F12(u16 boxHandle),1,192,0x001E8118
+code/game/collision.h,1279,Collide_PuffBoxExtents,"void Collide_PuffBoxExtents(u16 boxHandle, s16 puffVal)",1,256,0x0017A998
+code/game/collision.h,1327,Collide_GetBoxPos_S20F12,"int Collide_GetBoxPos_S20F12(u16 boxHandle, S20F12Vect3D *pPos)",1,248,0x001E81D8
+code/game/collision.h,1353,Collide_GetBoxSetMaxY_S20F12,S20F12 Collide_GetBoxSetMaxY_S20F12(u16 boxHandle),1,108,0x00126190
+code/game/dynamic/bomb.h,206,Bomb_SetNapalmInfo,"void Bomb_SetNapalmInfo(BombStruct *pBomb, u16 napalmMaxSize)",2,52,0x00109868
+code/game/dynamic/gunbuddy.h,205,GunBuddy_ForcePassiveTargetting,void GunBuddy_ForcePassiveTargetting(GunBuddyStruct *pGunBuddy),1,48,0x0016A140
+code/game/dynamic/gunbuddy.h,214,GunBuddy_StartTargetting,void GunBuddy_StartTargetting(GunBuddyStruct *pGunBuddy),1,48,0x0016A170
+code/game/dynamic/tank.h,456,Tank_GetSecondaryWeaponAmmo,u16 Tank_GetSecondaryWeaponAmmo(TankStruct *pTank),1,48,0x001262F8
+code/game/dynamic/tank.h,469,Tank_GetSecondaryWeaponType,"enumWeaponType Tank_GetSecondaryWeaponType(TankStruct *pTank, bool getBomb)",1,152,0x00126328
+code/game/dynamic/tank.h,494,Tank_GetSecondaryWeapon,WeaponStruct *Tank_GetSecondaryWeapon(TankStruct *pTank),1,84,0x001263C0
+code/game/object.h,388,Object_GetNumFreeObjects,u32 Object_GetNumFreeObjects(void),1,88,0x0022B368
+code/game/team.h,258,Team_GetTeam,TeamStruct *Team_GetTeam(int i),34,112,0x0010D628
+code/game/team.h,274,Team_GetAlliance,AllianceStruct *Team_GetAlliance(int i),3,68,0x00126270
+code/game/team.h,370,Team_AddTargetKill,void Team_AddTargetKill(int teamNum),4,188,0x001414C0
+code/game/weapon.h,146,Weapon_GetWeaponLevel,int Weapon_GetWeaponLevel(WeaponStruct *pWeapon),3,60,0x001262B8
+code/game/weapon.h,159,Weapon_IncreaseWeaponLevel,int Weapon_IncreaseWeaponLevel(WeaponStruct *pWeapon),1,124,0x00214D68
+code/game/wrapper/BThuds.h,184,BThuds_SetRadarOff,void BThuds_SetRadarOff(u16 teamNum),1,80,0x00214DE8
+code/graphics/effects.h,149,Effect_GetAxisPrim,aRenderPrimCmd_RotationAxis *Effect_GetAxisPrim(void),10,120,0x00107138
+code/graphics/effects.h,166,Effect_ResetAxisPrimCount,void Effect_ResetAxisPrimCount(void),1,100,0x00183728
+code/graphics/text.h,37,Text_SetMonoWidthPrinting,void Text_SetMonoWidthPrinting(void),1,44,0x001C48E8
+code/graphics/text.h,53,Text_SetAdjustedWidthPrinting,void Text_SetAdjustedWidthPrinting(void),1,40,0x001C4918
+code/graphics/viewport_inline.h,35,Viewport_GetCurrViewport,Viewport *Viewport_GetCurrViewport(void),1,72,0x00126980
+code/graphics/viewport_inline.h,48,Viewport_GetCurrDisplayEnv,DISPENV *Viewport_GetCurrDisplayEnv(void),1,64,0x00126458
+code/graphics/viewport_inline.h,59,Viewport_GetMode,EViewportMode Viewport_GetMode(void),4,52,0x001836F0
+code/graphics/viewport_inline.h,83,Viewport_GetDisplayWidth,int16 Viewport_GetDisplayWidth(void),1,64,0x00126418
+code/movieCode/defs.h,57,DmaAddr,void *DmaAddr(void *val),2,60,0x0024D828
+code/movieCode/defs.h,62,UncAddr,void *UncAddr(void *val),5,68,0x0024D868
+code/psxcode/gte_inline.h,35,GTE_RotMatrixMulS16Vect3DYieldS20F12Vect3D,"void GTE_RotMatrixMulS16Vect3DYieldS20F12Vect3D(const tMATRIX *pmMatrix, const S16Vect3D *pvsIn, S20F12Vect3D *pvflOut)",1,160,0x00144928
+code/psxcode/gte_inline.h,109,GTE_RotTransFPMatrixMulS16Vect3DYieldS20F12Vect3D,"void GTE_RotTransFPMatrixMulS16Vect3DYieldS20F12Vect3D(const tMATRIX *pmfMatrix, const S16Vect3D *pvsIn, S20F12Vect3D *pvflOut)",1,116,0x00144850
+code/psxcode/s16vect3d_inline.h,16,S16Vect3D_Set,"void S16Vect3D_Set(S16Vect3D *pVec, int16 x, int16 y, int16 z)",1,96,0x001448C8
+code/psxcode/s16vect3d_inline.h,28,S16Vect3D_Copy,"void S16Vect3D_Copy(S16Vect3D *dst, const S16Vect3D *src)",1,96,0x001447F0
+code/psxcode/s20f12_inline.h,17,S20F12_Min,"S20F12 S20F12_Min(S20F12 a, S20F12 b)",127,64,0x001022D0
+code/psxcode/s20f12_inline.h,40,S20F12_Neg,S20F12 S20F12_Neg(S20F12 a),14,52,0x0010CB48
+code/psxcode/s20f12_inline.h,47,S20F12_Abs,S20F12 S20F12_Abs(S20F12 a),127,60,0x00102220
+code/psxcode/s20f12_inline.h,54,S20F12_Add,"S20F12 S20F12_Add(S20F12 a, S20F12 b)",127,56,0x00102260
+code/psxcode/s20f12_inline.h,61,S20F12_Sub,"S20F12 S20F12_Sub(S20F12 a, S20F12 b)",127,56,0x00102298
+code/psxcode/s20f12_inline.h,72,S20F12_MulInt,"S20F12 S20F12_MulInt(S20F12 a, int b)",22,56,0x0010CC80
+code/psxcode/s20f12_inline.h,87,S20F12_DivInt,"S20F12 S20F12_DivInt(S20F12 a, int b)",20,68,0x0014C7A8
+code/psxcode/s20f12_inline.h,105,S20F12_FromInt,S20F12 S20F12_FromInt(int wholePart),40,52,0x001096E8
+code/psxcode/s20f12_inline.h,112,S20F12_ToInt,int S20F12_ToInt(S20F12 a),34,76,0x00106E50
+code/psxcode/s20f12_inline.h,119,S20F12_ToIntRound,int S20F12_ToIntRound(S20F12 a),29,148,0x00106EA0
+code/psxcode/s20f12_inline.h,152,S20F12_LeadingZeroCount,int S20F12_LeadingZeroCount(S20F12 a),127,156,0x00102180
+code/psxcode/s20f12_inline.h,226,S20F12_Mul,"S20F12 S20F12_Mul(S20F12 a, S20F12 b)",49,76,0x00106E00
+code/psxcode/s20f12_inline.h,426,S20F12_Div,"S20F12 S20F12_Div(S20F12 a, S20F12 b)",27,520,0x0010CCB8
+code/psxcode/s20f12_inline.h,517,S20F12_Sin,S20F12 S20F12_Sin(S20F12 a),1,80,0x001FDAA8
+code/psxcode/s20f12_inline.h,524,S20F12_Cos,S20F12 S20F12_Cos(S20F12 a),1,80,0x001FDAF8
+code/psxcode/s20f12_inline.h,531,S20F12_ATan2,"S20F12 S20F12_ATan2(S20F12 y, S20F12 x)",14,96,0x0010CFE0
+code/psxcode/s20f12_inline.h,603,S20F12_Length2,"S20F12 S20F12_Length2(S20F12 a, S20F12 b)",3,208,0x0010D080
+code/psxcode/s20f12_inline.h,614,S20F12_Length3,"S20F12 S20F12_Length3(S20F12 a, S20F12 b, S20F12 c)",1,268,0x0018ED18
+code/psxcode/s20f12_inline.h,627,S20F12_LengthQuick2,"S20F12 S20F12_LengthQuick2(S20F12 a, S20F12 b)",15,220,0x0014CC38
+code/psxcode/s20f12_inline.h,648,S20F12_LengthQuick3,"S20F12 S20F12_LengthQuick3(S20F12 a, S20F12 b, S20F12 c)",7,340,0x0010D150
+code/psxcode/s20f12_inline.h,677,S20F12_LengthBoundUpr2,"S20F12 S20F12_LengthBoundUpr2(S20F12 a, S20F12 b)",1,112,0x001AA5D8
+code/psxcode/s20f12_inline.h,713,S20F12_LengthQuickSafe2ang,"S20F12 S20F12_LengthQuickSafe2ang(S20F12 dx, S20F12 dz, BtAngle *pAngle_out)",1,192,0x001FD8E8
+code/psxcode/s20f12vect2d_inline.h,23,S20F12Vect2D_Set,"void S20F12Vect2D_Set(S20F12Vect2D *pVec, S20F12 x, S20F12 z)",1,48,0x00125C78
+code/psxcode/s20f12vect2d_inline.h,55,S20F12Vect2D_EqZero,bool S20F12Vect2D_EqZero(const S20F12Vect2D *a),1,76,0x0010D740
+code/psxcode/s20f12vect2d_inline.h,87,S20F12Vect2D_Sub,"void S20F12Vect2D_Sub(S20F12Vect2D *pvflResult, S20F12Vect2D *pvflA, S20F12Vect2D *pvflB)",1,140,0x00125CA8
+code/psxcode/s20f12vect2d_inline.h,100,S20F12Vect2D_LengthQuick,S20F12 S20F12Vect2D_LengthQuick(const S20F12Vect2D *a),2,92,0x0010D2A8
+code/psxcode/s20f12vect2d_inline.h,113,S20F12Vect2D_LengthQuickExplicit,"S20F12 S20F12Vect2D_LengthQuickExplicit(S20F12 ax, S20F12 az, S20F12 bx, S20F12 bz)",127,240,0x00100268
+code/psxcode/s20f12vect2d_inline.h,130,S20F12Vect2D_Normalize,"bool S20F12Vect2D_Normalize(S20F12Vect2D *dst, const S20F12Vect2D *src)",1,352,0x0010D308
+code/psxcode/s20f12vect3d_inline.h,21,S20F12Vect3D_Zero,void S20F12Vect3D_Zero(S20F12Vect3D *dst),1,48,0x001445E0
+code/psxcode/s20f12vect3d_inline.h,32,S20F12Vect3D_Set,"void S20F12Vect3D_Set(S20F12Vect3D *dst, S20F12 x, S20F12 y, S20F12 z)",3,60,0x00144610
+code/psxcode/s20f12vect3d_inline.h,89,S20F12Vect3D_Add,"void S20F12Vect3D_Add(S20F12Vect3D *dst, const S20F12Vect3D *a, const S20F12Vect3D *b)",9,92,0x00141330
+code/psxcode/s20f12vect3d_inline.h,102,S20F12Vect3D_AddEq,"void S20F12Vect3D_AddEq(S20F12Vect3D *dst, const S20F12Vect3D *a)",3,88,0x00125D98
+code/psxcode/s20f12vect3d_inline.h,114,S20F12Vect3D_Sub,"void S20F12Vect3D_Sub(S20F12Vect3D *dst, const S20F12Vect3D *a, const S20F12Vect3D *b)",20,92,0x00125DF0
+code/psxcode/s20f12vect3d_inline.h,151,S20F12Vect3D_Copy,"void S20F12Vect3D_Copy(S20F12Vect3D *dst, const S20F12Vect3D *src)",11,64,0x00160B48
+code/psxcode/s20f12vect3d_inline.h,163,S20F12Vect3D_ScaleInt,"void S20F12Vect3D_ScaleInt(S20F12Vect3D *dst, int c, const S20F12Vect3D *src)",1,136,0x001ED5A0
+code/psxcode/s20f12vect3d_inline.h,175,S20F12Vect3D_Scale,"void S20F12Vect3D_Scale(S20F12Vect3D *dst, S20F12 c, const S20F12Vect3D *src)",8,136,0x00144768
+code/psxcode/s20f12vect3d_inline.h,187,S20F12Vect3D_ScaleEq,"void S20F12Vect3D_ScaleEq(S20F12Vect3D *dst, S20F12 c)",1,124,0x00125E50
+code/psxcode/s20f12vect3d_inline.h,333,S20F12Vect3D_Cross,"void S20F12Vect3D_Cross(S20F12Vect3D *dst, const S20F12Vect3D *a, const S20F12Vect3D *b)",1,252,0x00125ED0
+code/psxcode/s20f12vect3d_inline.h,405,S20F12Vect3D_LengthQuick,S20F12 S20F12Vect3D_LengthQuick(const S20F12Vect3D *a),5,100,0x001ED6B0
+code/psxcode/s20f12vect3d_inline.h,427,S20F12Vect3D_EqZero,bool S20F12Vect3D_EqZero(const S20F12Vect3D *a),10,88,0x001071B0
+code/psxcode/s20f12vect3d_inline.h,541,S20F12Vect3D_LengthQuickExplicit,"S20F12 S20F12Vect3D_LengthQuickExplicit(S20F12 ax, S20F12 ay, S20F12 az, S20F12 bx, S20F12 by, S20F12 bz)",127,744,0x00100358
+code/psxcode/s20f12vect3d_inline.h,630,S20F12Vect3D_Normalize,"bool S20F12Vect3D_Normalize(S20F12Vect3D *dst, const S20F12Vect3D *src)",10,448,0x00106F78
+code/psxcode/s20f12vect3d_inline.h,779,S20F12Vect3D_NormalizePrep,u_int32 S20F12Vect3D_NormalizePrep(const S20F12Vect3D *src),127,256,0x00100640
+code/psxcode/s4f12_inline.h,29,S4F12_Add,"S4F12 S4F12_Add(S4F12 a, S4F12 b)",127,88,0x00102010
+code/psxcode/s4f12_inline.h,36,S4F12_Sub,"S4F12 S4F12_Sub(S4F12 a, S4F12 b)",127,88,0x00102068
+code/psxcode/s4f12_inline.h,50,S4F12_Abs,S4F12 S4F12_Abs(S4F12 a),127,80,0x001020C0
+code/psxcode/s4f12_inline.h,57,S4F12_Mul,"S4F12 S4F12_Mul(S4F12 a, S4F12 b)",1,168,0x00106B98
+code/psxcode/s4f12_inline.h,170,S4F12_Min,"S4F12 S4F12_Min(S4F12 a, S4F12 b)",127,112,0x00102110
+code/psxcode/s4f12vect2d_inline.h,102,S4F12Vect2D_LengthQuickExplicit,"S4F12 S4F12Vect2D_LengthQuickExplicit(S4F12 ax, S4F12 az, S4F12 bx, S4F12 bz)",127,352,0x00100108
+code/shared/tanktypes.h,64,TankType_BitToEnum,enumTankType TankType_BitToEnum(u32 tankBit),3,152,0x00178758
+code/utility/global_inline.h,8,Int32_ToInt16,int16 Int32_ToInt16(int32 value),10,56,0x00161328
+code/utility/global_inline.h,22,S20F12BTP_FromS16BT,S20F12 S20F12BTP_FromS16BT(s16 coordinate),21,96,0x0010D7E8
+code/utility/global_inline.h,27,S20F12BTP_ToS16BT,s16 S20F12BTP_ToS16BT(S20F12 flCoordinate),9,96,0x00160E30
+code/utility/global_inline.h,39,S20F12Vect3DBTP_FromS16BTExplicit,"void S20F12Vect3DBTP_FromS16BTExplicit(S20F12Vect3D *pVec, s16 x, s16 y, s16 z)",2,224,0x001F3828
+tech/3DOLibrary/core/ee/lists_ti.h,434,tSList_Pop_I,struct tSList_Node *tSList_Pop_I(struct tSList_Node *pNode),1,40,0x002AFCC0
+tech/3DOLibrary/math/ee/float_ti.h,169,tFloat_Mac2_I,"float tFloat_Mac2_I(float a, float b, float c, float d)",1,16,0x002A3468
+tech/3DOLibrary/math/ee/float_ti.h,220,tFloat_Mac2_I,"float tFloat_Mac2_I(float a, float b, float c, float d)",1,16,0x00278C00
+tech/3DOLibrary/math/ee/float_ti.h,221,tFloat_Mac2_I,"float tFloat_Mac2_I(float a, float b, float c, float d)",133,72,0x00100000
+tech/3DOLibrary/math/ee/float_ti.h,249,tFloat_Mac3_I,"float tFloat_Mac3_I(float a, float b, float c, float d, float e, float f)",133,88,0x00100048
+tech/3DOLibrary/math/ee/float_ti.h,278,tFloat_Mac4_I,"float tFloat_Mac4_I(float a, float b, float c, float d, float e, float f, float g, float h)",133,104,0x001000A0
+tech/3DOLibrary/render/ee/dma_t.h,133,tDMA_Emit128_I,void tDMA_Emit128_I(uint128 value),1,88,0x002611E0
+tech/3DOLibrary/render/ee/dma_t.h,144,tDMA_Emit64_I,"void tDMA_Emit64_I(uint64 value1, uint64 value2)",1,84,0x00261088
+tech/3DOLibrary/render/ee/dma_t.h,187,tDMA_Emit_I,"void tDMA_Emit_I(tDMA_Type type, int qwc, const void *address, uint32 bonus1, uint32 bonus2)",1,144,0x002610E0
+tech/3DOLibrary/render/ee/dma_t.h,203,_tDMA_EmitCnt_I,"void _tDMA_EmitCnt_I(int qwc, uint32 bonus1, uint32 bonus2)",1,108,0x00261238
+tech/3DOLibrary/render/ee/dma_t.h,218,tDMA_EmitCnt_I,"void tDMA_EmitCnt_I(int qwc, const void *address, uint32 bonus1, uint32 bonus2)",1,108,0x00261170
+tech/3DOLibrary/render/ee/dma_t.h,325,tDMA_GetFreeSpace,int tDMA_GetFreeSpace(void),1,72,0x00260EE8
+tech/3DOLibrary/render/ee/draw_t.h,1251,tDraw_Flush_I,int tDraw_Flush_I(void),1,76,0x00260E98
+tech/3DOLibrary/render/ee/framebuffer_t.h,244,tFrameBuffer_GetPhysicalWidth,unsigned int tFrameBuffer_GetPhysicalWidth(const tFrameBuffer *pThis),1,52,0x00260E28
+tech/3DOLibrary/render/ee/framebuffer_t.h,262,tFrameBuffer_GetPhysicalHeight,unsigned int tFrameBuffer_GetPhysicalHeight(const tFrameBuffer *pThis),1,52,0x00260E60
+tech/3DOLibrary/render/ee/gs_t.h,348,tGS_WriteRegister,"void tGS_WriteRegister(tGS_Register reg, uint64 val)",1,264,0x00260F30
+tech/render/drawCache/inc/drawCache.h,86,aRenderDrawCache_Emit_I,void aRenderDrawCache_Emit_I(const aRenderDrawCache *pDrawCache),1,80,0x00261038

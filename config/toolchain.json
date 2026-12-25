@@ -1,0 +1,12 @@
+{
+  "compilers": "~/ps2-compilers",
+  "cc": "ee-gcc2.9-991111b",
+  "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+  "as": "ee-gcc2.9-991111/ee/bin/as",
+  "cflags": "-O0 -g -G0 -fno-builtin -I code -I tech/3DOLibrary -I tech/render",
+  "asflags": "-g -G0",
+  "_optimised": "3DO's library and renderer. The game's own code, and the sound code that code/movieCode/disp.c includes, is not optimised",
+  "optimised": "tech/",
+  "optflags": "-O2",
+  "encoding": "cp1252"
+}
