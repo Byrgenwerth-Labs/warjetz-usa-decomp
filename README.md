@@ -1,18 +1,49 @@
-# World Destruction League: WarJetz decompilation (USA)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="WarJetz. USA, 2001. The last of them hold the line. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of World Destruction League: WarJetz*<br>
+*(PlayStation 2, USA): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **World Destruction League: WarJetz** (3DO, 2001), PlayStation 2, SLUS-20007. The executable has debug info in stabs, so types, names, source files and lines are the originals.
 The game's own code (`src/code/`) was built unoptimised. 3DO's library and renderer (`src/tech/`), which are part of the program, were built with `-O2`.
-The [European release](https://github.com/lemiur/warjetz-europe-decomp) is decompiled as well. It has the same library, and differs in 84 of the game's functions.
+The [European release](https://github.com/Byrgenwerth-Labs/warjetz-europe-decomp) is decompiled as well. It has the same library, and differs in 84 of the game's functions.
 
 **Progress: 5,623 of 5,631 functions** compile to the original's bytes (1,748,640 of 1,752,540 bytes, 99.78%), each copy of a header's function counted. All 256 source files are here, and the game's own code is complete, constants and variables included.
 4 more functions are assembly in the original and identical. Two functions of 3DO's library and renderer are open: `notes/open/` has the best version of each, with what differs. Two copies of a header's function can't come out; NOTES.md, "What is open", says why.
 
 NOTES.md says how the compiler was found, which odd forms the source has and why, and what is still open.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts that stand in its code are here, because the source doesn't match without them: what the commentators say, the messages of the memory card, names of planes, levels and files,
-and messages for the developers. So are the numbers of its tables. They belong to their owners, and so does 3DO's library. This is an unofficial project, not connected with the game's developer or publisher.
+<a id="setup"></a>
 
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the disc's `SLUS_200.07` in `orig/`. SHA-1: `5044fa3e5b4020baf73748d34f89e1d1a644f2aa`. With the European release's `SLES_502.62` beside it (SHA-1 `ebd7b4eb70746555200912ed1c0d336e6169ffd1`), `near` can compare the two; nothing else needs it.
 2. Get two compilers from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers) and unpack each into a folder of its own under `~/ps2-compilers` in WSL:
@@ -32,7 +63,12 @@ and messages for the developers. So are the numbers of its tables. They belong t
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py Pilot_Bomb                         # prototype, locals, original source lines and instructions with names
@@ -62,7 +98,21 @@ It must also pass the [match] rules (`rules`); until then it stands in `notes/op
 
 **Functions of headers:** a `static inline` function of a header is in the program once for each file that emits it. The tools count every copy, so the totals of `compare.py` (5,631) are larger than the number of different functions (3,133).
 
-## Compiler
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->5,623 of 5,631 functions matched (99.86%), 1,748,640 of 1,752,540 bytes (99.78%).
+
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -74,7 +124,9 @@ It must also pass the [match] rules (`rules`); until then it stands in `notes/op
 
 NOTES.md, "The compiler", has the evidence.
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -92,16 +144,35 @@ NOTES.md, "The compiler", has the evidence.
 
 **Left out:** zlib 1.1, which 3DO's library uses and which is public source, and Sony's libraries, which have no debug info of this kind.
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 `build/bin/mutate` plants a mistake in the matching functions and compares again. A round on the finished source (2026-12-25, `mutate -s src -r 20251225`) planted 6,082 mistakes, and 5,029 of them compiled. 4,974 were noticed. The other 55, at 35 places, were read, and none is a hole:
 they compile to the same code, or change the size of a local array within its padding. NOTES.md, "Status", lists the kinds.
 
-The self-tests of the tools are in [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), where the tools come from.
+The self-tests of the tools are in [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), where the tools come from.
 
-## Not done yet
+</details>
+<details>
+<summary><b>Not done yet</b></summary>
 
 - Two functions of `src/tech/` are open.
 - The game was never run for this project. What the comments say about it comes from reading the code. A comment that begins with `guess:` isn't proved by the code either.
 - There is no link step: functions are compared one by one, and no complete executable is built.
 - The debug info doesn't name the inline functions of 3DO's headers or any macro. About 100 names of them are ours, and the comments say so.
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts that stand in its code are here, because the source doesn't match without them: what the commentators say, the messages of the memory card, names of planes, levels and files,
+and messages for the developers. So are the numbers of its tables. They belong to their owners, and so does 3DO's library. This is an unofficial project, not connected with the game's developer or publisher.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
