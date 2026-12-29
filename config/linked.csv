@@ -1,0 +1,245 @@
+file,bytes,linked,why
+code/audio/commentary.c,12132,no,.text: 126 of 3060 words differ
+code/audio/sound.c,18312,no,.text: 369 of 4596 words differ
+code/audio/special.c,3516,no,.text: 115 of 881 words differ
+code/audio/xa.c,5556,no,.text: 115 of 1397 words differ
+code/control/mem_card.c,15816,no,.text: 115 of 3971 words differ
+code/control/pad_config.c,9608,no,.text: 172 of 2409 words differ
+code/debug/debug.c,4992,no,.text: 115 of 1253 words differ
+code/game/ai/AiThinker.c,3180,no,.text: 115 of 797 words differ
+code/game/ai/bhvstate.c,2948,no,.text: 115 of 739 words differ
+code/game/ai/gunner.c,5608,no,.text: 179 of 1409 words differ
+code/game/ai/jetairlord.c,8244,no,.text: 128 of 2067 words differ
+code/game/ai/jetattackcon.c,6328,no,.text: 119 of 1589 words differ
+code/game/ai/jetbehavior.c,12908,no,.text: 277 of 3241 words differ
+code/game/ai/jetbomb.c,11400,no,.text: 166 of 2860 words differ
+code/game/ai/jetcash.c,15800,no,.text: 278 of 3968 words differ
+code/game/ai/jetengage.c,24044,no,.text: 385 of 6029 words differ
+code/game/ai/jetnavigate.c,4672,no,.text: 119 of 1175 words differ
+code/game/ai/jetpatrol.c,7268,no,.text: 279 of 1825 words differ
+code/game/ai/los.c,3968,no,.text: 119 of 997 words differ
+code/game/ai/node.c,5896,no,.text: 115 of 1476 words differ
+code/game/ai/pilot.c,21400,no,.text: 399 of 5363 words differ
+code/game/airlord.c,8936,no,.text: 115 of 2243 words differ
+code/game/camera.c,13252,no,.text: 383 of 3332 words differ
+code/game/campaign.c,7700,no,.text: 115 of 1932 words differ
+code/game/collision.c,45368,no,.text: 420 of 11384 words differ
+code/game/dynamic/blastring.c,10200,no,.text: 208 of 2558 words differ
+code/game/dynamic/bomb.c,10024,no,.text: 346 of 2517 words differ
+code/game/dynamic/bombball.c,16164,no,.text: 445 of 4061 words differ
+code/game/dynamic/building.c,19436,no,.text: 160 of 4877 words differ
+code/game/dynamic/cameradolly.c,3372,no,.text: 115 of 846 words differ
+code/game/dynamic/cargoplane.c,17932,no,.text: 411 of 4499 words differ
+code/game/dynamic/chaindestruct.c,4440,no,.text: 115 of 1113 words differ
+code/game/dynamic/chaosray.c,12456,no,.text: 380 of 3121 words differ
+code/game/dynamic/chunker.c,5224,no,.text: 145 of 1313 words differ
+code/game/dynamic/citadel.c,4848,no,.text: 135 of 1221 words differ
+code/game/dynamic/debris.c,7244,no,.text: 150 of 1815 words differ
+code/game/dynamic/destroyer.c,18840,no,.text: 504 of 4721 words differ
+code/game/dynamic/driftfragment.c,3524,no,.text: 144 of 883 words differ
+code/game/dynamic/ecm.c,4096,no,.text: 155 of 1029 words differ
+code/game/dynamic/emitter.c,8132,no,.text: 119 of 2041 words differ
+code/game/dynamic/explosion.c,7036,no,.text: 152 of 1763 words differ
+code/game/dynamic/firebox.c,5616,no,.text: 147 of 1408 words differ
+code/game/dynamic/flycamera.c,5432,no,.text: 115 of 1362 words differ
+code/game/dynamic/fragmentingobj.c,9056,no,.text: 138 of 2273 words differ
+code/game/dynamic/gate.c,5700,no,.text: 134 of 1431 words differ
+code/game/dynamic/gndvehicle.c,9776,no,.text: 193 of 2457 words differ
+code/game/dynamic/goalbox.c,6528,no,.text: 136 of 1638 words differ
+code/game/dynamic/gunbuddy.c,16952,no,.text: 353 of 4256 words differ
+code/game/dynamic/homingmissile.c,13068,no,.text: 380 of 3281 words differ
+code/game/dynamic/ksat.c,9996,no,.text: 222 of 2507 words differ
+code/game/dynamic/laser.c,10028,no,.text: 326 of 2513 words differ
+code/game/dynamic/lavajet.c,10984,no,.text: 223 of 2759 words differ
+code/game/dynamic/lobanchor.c,2324,yes,
+code/game/dynamic/lobiter.c,1496,yes,
+code/game/dynamic/mine.c,5144,no,.text: 130 of 1293 words differ
+code/game/dynamic/nukeblast.c,18716,no,.text: 371 of 4688 words differ
+code/game/dynamic/nukedebris.c,3656,no,.text: 115 of 919 words differ
+code/game/dynamic/particleemitter.c,27688,no,.text: 313 of 6948 words differ
+code/game/dynamic/perimzap.c,4608,no,.text: 155 of 1156 words differ
+code/game/dynamic/photonblast.c,10152,no,.text: 183 of 2544 words differ
+code/game/dynamic/powerup.c,19988,no,.text: 241 of 5016 words differ
+code/game/dynamic/sceneryanim.c,5640,no,.text: 115 of 1415 words differ
+code/game/dynamic/shield.c,13112,no,.text: 306 of 3290 words differ
+code/game/dynamic/singlestorybldg.c,2796,no,.text: 115 of 703 words differ
+code/game/dynamic/smoketrail.c,13132,no,.text: 183 of 3292 words differ
+code/game/dynamic/squigglewall.c,11068,no,.text: 205 of 2778 words differ
+code/game/dynamic/tank.c,49472,no,.text: 461 of 12400 words differ
+code/game/dynamic/tankhulk.c,7996,no,.text: 185 of 2008 words differ
+code/game/dynamic/tankselector.c,7916,no,.text: 137 of 1984 words differ
+code/game/dynamic/tankshell.c,18400,no,.text: 436 of 4617 words differ
+code/game/dynamic/train.c,15008,no,.text: 233 of 3767 words differ
+code/game/enummodels.c,3304,no,.text: 115 of 829 words differ
+code/game/game.c,29340,no,.text: 207 of 7364 words differ
+code/game/levels.c,3304,no,.text: 115 of 829 words differ
+code/game/object.c,12728,no,.text: 130 of 3189 words differ
+code/game/objectblast.c,13312,no,.text: 363 of 3348 words differ
+code/game/physics.c,34020,no,.text: 504 of 8531 words differ
+code/game/rom.c,5048,no,.text: 117 of 1267 words differ
+code/game/tankrestart.c,4656,no,.text: 115 of 1172 words differ
+code/game/team.c,14884,no,.text: 264 of 3738 words differ
+code/game/track.c,8280,no,.text: 307 of 2080 words differ
+code/game/training.c,6764,no,.text: 115 of 1697 words differ
+code/game/weapon.c,30756,no,.text: 406 of 7701 words differ
+code/game/woidel.c,10928,no,.text: 179 of 2741 words differ
+code/game/world.c,4424,no,.text: 115 of 1109 words differ
+code/game/wrapper/BTbitmaps.c,16396,no,.text: 160 of 4117 words differ
+code/game/wrapper/BThuds.c,85928,no,.data: 56 of 1544 words differ; .text: 916 of 21542 words differ
+code/game/wrapper/BTmenus.c,62300,no,.text: 115 of 15652 words differ
+code/game/wrapper/BTwrapup.c,14580,no,.text: 127 of 3664 words differ
+code/game/wrapper/btstring.c,12756,no,.text: 115 of 3194 words differ
+code/game/wrapper/codes.c,10144,no,.text: 115 of 2539 words differ
+code/game/wrapper/fullscreen.c,6348,no,.text: 115 of 1595 words differ
+code/game/wrapper/menu.c,23816,no,.text: 316 of 5985 words differ
+code/graphics/WaterEffects.c,6848,no,.text: 304 of 1717 words differ
+code/graphics/effects.c,21768,no,.text: 188 of 5448 words differ
+code/graphics/text.c,9116,no,.text: 215 of 2289 words differ
+code/graphics/viewport.c,3644,no,.text: 115 of 915 words differ
+code/language/locale.c,2900,no,.text: 115 of 727 words differ
+code/main.c,7836,no,.text: 115 of 1965 words differ
+code/movieCode/audiodec.c,3720,yes,
+code/movieCode/disp.c,50544,no,.data: 5 of 45 words differ; .text: 479 of 12691 words differ
+code/movieCode/movie_ps2.c,1540,yes,
+code/movieCode/movieplayer_r.c,3960,yes,
+code/movieCode/read.c,1344,yes,
+code/movieCode/readbuf.c,844,yes,
+code/movieCode/strfile_t.c,1432,no,.data: 1 of 8 words differ
+code/movieCode/vibuf.c,7024,no,.text: 62 of 1769 words differ
+code/movieCode/videodec.c,3732,yes,
+code/movieCode/vobuf.c,1008,yes,
+code/portps2/fastload.c,792,yes,
+code/portps2/fileloader.c,12408,yes,
+code/portps2/ful.c,1472,yes,
+code/portps2/gfx2D_ps2.c,18220,no,.text: 131 of 4565 words differ
+code/portps2/loading.c,2676,no,.text: 8 of 672 words differ
+code/portps2/render_ps2.c,2704,no,.text: 115 of 677 words differ
+code/portps2/stubby.c,12284,no,.text: 115 of 3133 words differ
+code/portps2/tex.c,7356,no,.text: 115 of 1845 words differ
+code/portps2/tga.c,5744,no,.text: 115 of 1439 words differ
+code/portps2/vram.c,3496,no,.text: 115 of 879 words differ
+code/ps2Render/ProxLight.c,5168,yes,
+code/ps2Render/ps2Render.c,25724,yes,
+code/ps2Render/ps2Render2D.c,6348,no,.text: 115 of 1593 words differ
+code/ps2Render/ps2object.c,3664,no,.text: 115 of 917 words differ
+code/ps2Render/ps2vram.c,688,yes,
+code/psxcode/gte.c,2720,no,.text: 115 of 681 words differ
+code/psxcode/loaders.c,15880,no,.text: 281 of 3996 words differ
+code/psxcode/s20f12.c,3036,no,.text: 117 of 761 words differ
+code/psxcode/s20f12vect3d.c,2652,no,.text: 115 of 665 words differ
+code/psxcode/scene.c,2892,no,.text: 115 of 725 words differ
+code/psxcode/serial.c,756,yes,
+code/psxcode/tankmodel.c,2856,no,.text: 115 of 715 words differ
+code/unnamed/unit014.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit017.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit026.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit027.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit043.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit045.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit051.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit069.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit089.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit091.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit092.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit093.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit096.c,2616,no,.text: 115 of 655 words differ
+code/unnamed/unit105.c,2616,no,.text: 115 of 655 words differ
+code/utility/allocator.c,3800,no,.text: 115 of 957 words differ
+code/utility/trig.c,3900,no,.text: 115 of 979 words differ
+tech/3DOLibrary/audio/ee/filename_t.c,1368,yes,
+tech/3DOLibrary/core/ee/assert_t.c,376,no,.data: 1 of 10 words differ
+tech/3DOLibrary/core/ee/cd_t.c,2788,no,.data: 9 of 13 words differ; .text: 5 of 697 words differ
+tech/3DOLibrary/core/ee/cddir_t.c,3188,no,.data: 1 of 10 words differ
+tech/3DOLibrary/core/ee/cdsony_t.c,388,no,.data: overlaps another file
+tech/3DOLibrary/core/ee/file_t.c,5976,no,.data: 1 of 8 words differ
+tech/3DOLibrary/core/ee/hashid_t.c,260,yes,
+tech/3DOLibrary/core/ee/hashtable_t.c,28,yes,
+tech/3DOLibrary/core/ee/heap_t.c,4096,no,.data: overlaps another file
+tech/3DOLibrary/core/ee/host_t.c,3044,no,.data: 2 of 9 words differ
+tech/3DOLibrary/core/ee/inifile_t.c,696,no,.data: 1 of 8 words differ
+tech/3DOLibrary/core/ee/iop_t.c,844,no,.data: 1 of 40 words differ
+tech/3DOLibrary/core/ee/library_t.c,1368,yes,
+tech/3DOLibrary/core/ee/lists_t.c,304,yes,
+tech/3DOLibrary/core/ee/memfile_t.c,2048,no,.data: 1 of 8 words differ
+tech/3DOLibrary/core/ee/pad_t.c,8360,no,.data: 1 of 14 words differ; .text: 1 of 2103 words differ
+tech/3DOLibrary/core/ee/psx_ps2_temp.c,420,yes,
+tech/3DOLibrary/core/ee/random_t.c,84,yes,
+tech/3DOLibrary/core/ee/systemfont_t.c,3516,no,.data: 1 of 20 words differ
+tech/3DOLibrary/core/ee/target_t.c,740,no,.data: 4 of 30 words differ; .text: 3 of 186 words differ
+tech/3DOLibrary/core/ee/timer_t.c,2232,no,.data: 1 of 314 words differ
+tech/3DOLibrary/core/ee/vibrate_t.c,2100,no,.data: overlaps another file
+tech/3DOLibrary/core/ee/vprintf_t.c,3172,yes,
+tech/3DOLibrary/font/ee/font_t.c,5724,yes,
+tech/3DOLibrary/math/ee/fixed20_12_t.c,200,yes,
+tech/3DOLibrary/math/ee/float_t.c,936,no,1 functions are not in its object
+tech/3DOLibrary/math/ee/matrixfloat_t.c,6052,yes,
+tech/3DOLibrary/math/ee/matrixfloat_vu0_t.c,128,yes,
+tech/3DOLibrary/math/ee/scalar_t.c,104,no,1 functions are not in its object
+tech/3DOLibrary/math/ee/vector20_12_t.c,480,yes,
+tech/3DOLibrary/math/ee/vectorfloat_t.c,1652,yes,
+tech/3DOLibrary/math/ee/vectorfloat_vu0_t.c,60,yes,
+tech/3DOLibrary/memcard/ee/memcard_t.c,17352,no,.data: 1 of 82 words differ
+tech/3DOLibrary/memcard/ee/shiftjis_t.c,436,yes,
+tech/3DOLibrary/render/ee/dma2_t.c,1000,no,.data: 1 of 28 words differ
+tech/3DOLibrary/render/ee/dma_t.c,1952,no,.data: 1 of 23 words differ
+tech/3DOLibrary/render/ee/draw_t.c,21008,no,.data: 1 of 15 words differ
+tech/3DOLibrary/render/ee/fog_t.c,36,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/framebuffer_t.c,616,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/gs_t.c,3464,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/hash_t.c,400,no,.data: overlaps another file
+tech/3DOLibrary/render/ee/light_t.c,144,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/lightgroup_t.c,588,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/material_t.c,1364,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/model_t.c,1572,no,.data: 1 of 9 words differ
+tech/3DOLibrary/render/ee/modelinstance_t.c,5332,no,1 functions are not in its object
+tech/3DOLibrary/render/ee/packet_t.c,7888,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/palette_t.c,2228,no,.data: 1 of 16 words differ
+tech/3DOLibrary/render/ee/render_t.c,164,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/rendermath_t.c,2716,no,.data: 1 of 10 words differ
+tech/3DOLibrary/render/ee/renderprofile_t.c,936,no,.data: 5 of 16 words differ; .text: 4 of 246 words differ
+tech/3DOLibrary/render/ee/texture_t.c,3860,no,.data: 1 of 8 words differ; .rodata: 7 of 77 words differ; .text: 1 of 972 words differ
+tech/3DOLibrary/render/ee/video_t.c,576,no,.data: 1 of 13 words differ
+tech/3DOLibrary/render/ee/viewport_t.c,124,no,.data: 1 of 8 words differ
+tech/3DOLibrary/render/ee/vucode_t.c,304,no,.data: 1 of 15 words differ
+tech/3DOLibrary/render/ee/vudraw_t.c,3032,no,.data: 1 of 24 words differ
+tech/3DOLibrary/zipman/ee/zipman_t.c,584,yes,
+tech/render/core/code/debugMenu.c,1120,yes,
+tech/render/core/code/debugText.c,752,yes,
+tech/render/core/code/dict.c,404,no,.data: overlaps another file
+tech/render/core/code/font.c,40,yes,
+tech/render/core/code/hashTable.c,1032,yes,
+tech/render/core/code/math.c,872,yes,
+tech/render/core/code/memAllocator.c,160,yes,
+tech/render/core/code/memResource.c,1112,yes,
+tech/render/core/code/memory.c,396,yes,
+tech/render/core/ps2_3do/font_ps2_3do.c,604,yes,
+tech/render/drawCache/code/drawCache.c,344,yes,
+tech/render/fx/code/fx.c,11308,yes,
+tech/render/fx/code/fxCommand.c,1852,yes,
+tech/render/fx/code/fxMatrix.c,672,yes,
+tech/render/heightField/code/block.c,8352,yes,
+tech/render/heightField/code/blockCache.c,4660,yes,
+tech/render/heightField/code/heightField.c,1032,no,.data: its place is not known
+tech/render/heightField/code/intersect.c,1716,yes,
+tech/render/heightField/code/terrainTexture.c,10012,yes,
+tech/render/heightField/code/waterCache.c,2124,yes,
+tech/render/heightFieldInstance/code/heightFieldInstance.c,472,yes,
+tech/render/heightFieldInstance/code/pvs.c,3340,yes,
+tech/render/heightFieldInstance/code/softClip.c,1652,yes,
+tech/render/heightFieldInstance/code/softRasterize.c,1552,yes,
+tech/render/instance/code/instance.c,1644,yes,
+tech/render/instance/ps2_3do/instance_ps2_3do.c,1916,no,.text: 1 of 486 words differ
+tech/render/instance/ps2_3do/offScreen_ps2_3do.c,5392,yes,
+tech/render/instance/ps2_3do/vram_ps2_3do.c,416,yes,
+tech/render/model/code/model.c,548,yes,
+tech/render/model/code/modelInstance.c,1448,no,.text: 5 of 368 words differ
+tech/render/model/code/register.c,2280,yes,
+tech/render/model/ps2_3do/modelInstance_ps2_3do.c,9308,no,1 functions are not in its object
+tech/render/model/ps2_3do/model_ps2_3do.c,2496,yes,
+tech/render/shadowVolume/code/shadowVolume.c,7732,yes,
+tech/render/textureGroup/code/textureGroup.c,2400,yes,
+tech/render/textureGroup/ps2_3do/textureGroup_ps2_3do.c,4052,no,.data: overlaps another file
+tech/render/vertexArray/ps2_3do/vertexArray_ps2_3do.c,14852,yes,
+tech/render/volume/code/volume.c,2160,yes,
+tech/render/volume/code/volumeObject.c,848,yes,
+tech/render/volume/ps2_3do/volume_ps2_3do.c,656,no,.text: 1 of 166 words differ
