@@ -122,10 +122,11 @@ The map and the figures count the code that this project decompiles: 1,752,540 o
 |---|---|---|---|
 | **The studio's own:** assembly for the processor's registers and interrupts | 9 | 464 | **not decompiled** |
 | Libraries that come with the tools: Sony's, the C library, GCC's | 607 | 115,400 | part of every PS2 game |
-| zlib | 23 | 12,424 | public source |
 | Without a name: the space between functions, and small pieces of the libraries |  | 9,164 |  |
 
 The programs for the vector units, 55,744 bytes, are here: 4 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLUS_200.07 vu` compares them with the original, and all are identical. The figures don't count them.
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: zlib 1.1.3. All 23 functions, 12,424 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The figures don't count them. zlib is other people's work under its own licence, which stands in its files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -163,7 +164,7 @@ NOTES.md, "The compiler", has the evidence.
 | `NOTES.md` | what is known about the game's source and what is open |
 | `AGENTS.md` | the source rules |
 
-**Left out:** zlib 1.1, which 3DO's library uses and which is public source, and Sony's libraries, which have no debug info of this kind.
+**In `named/`:** zlib 1.1.3, which 3DO's library uses. **Left out:** Sony's libraries, which have no debug info of this kind.
 
 </details>
 <details>

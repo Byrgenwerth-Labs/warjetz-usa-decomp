@@ -111,7 +111,7 @@ and Sony's names of 14 hardware registers (`GIF_MODE`, `D1_CHCR` and so on) in `
 - **Variables the linker left out** (`extract.py` lists them as "no address"): five tables of fixed_t.c, tgLight_DefaultAmbient, tTarget_Month and tTexture_SwizzleIndex8Table. `src/` doesn't have them.
 - **Functions of headers** are recorded with the header's name in every file that emits them. They stand under `src/` once, in the header.
 - **disp.c includes audio_t.c.** Its functions count as disp.c's, and are not optimised, unlike the rest of `tech/`.
-- **zlib** 1.1, which 3DO's zipman_t.c uses, is public source and not part of this project: `game_source` in `tools/game.h` leaves its files out.
+- **zlib** 1.1, which 3DO's zipman_t.c uses, is public source and stands in `named/zlib/`: `game_source` in `tools/game.h` leaves its files out of `src/`.
 - **Two enumerations** have constants with the same names, DONE and BAD. gcc warns about it in `build.py --types`. It does no harm there.
 - **Alignment.** The types whose name has Align128 are aligned to 16 bytes. The records don't say so; the layouts and the 64-bit accesses do. For tMemCard it is one 64-bit load in tMemCard_ReadFile and in tMemCard_WriteFile; without the alignment 12 instructions differ in each.
 
