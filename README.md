@@ -112,6 +112,21 @@ It must also pass the [match] rules (`rules`); until then it stands in `notes/op
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 1,752,540 of the 1,945,736 bytes of code in the executable (90%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| Libraries that come with the tools: Sony's, the C library, GCC's | 607 | 115,400 | part of every PS2 game |
+| zlib | 23 | 12,424 | public source |
+| Programs for the vector units |  | 55,744 | **not decompiled**; not C |
+| Without a name: the space between functions, and small pieces of the libraries |  | 9,628 |  |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>Compiler</b></summary>
 
 | | |
