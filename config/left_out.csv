@@ -457,6 +457,15 @@ address,size,name,file,what
 0x002B4470,176,sceSifWriteBackDCache,,"Sony, C library, GCC"
 0x002B4938,1676,sceGsExecStoreImage,,"Sony, C library, GCC"
 0x002B5A88,88,sceVif1PkEnd,,"Sony, C library, GCC"
+0x002B5AEC,80,tCPU_AutoInit,,the studio's own: assembly for the processor
+0x002B5B44,8,teCPU_GetGP,,the studio's own: assembly for the processor
+0x002B5B54,16,teCPU_SetGP,,the studio's own: assembly for the processor
+0x002B5B64,16,teCPU_RestoreGP,,the studio's own: assembly for the processor
+0x002B5B7C,8,tCPU_EnableIRQ,,the studio's own: assembly for the processor
+0x002B5B8C,12,tCPU_DisableIRQ,,the studio's own: assembly for the processor
+0x002B5BA0,60,tCPU_IsIRQEnabled,,the studio's own: assembly for the processor
+0x002B5BE4,132,tCPU_GetFPURegisters,,the studio's own: assembly for the processor
+0x002B5C70,132,tCPU_SetFPURegisters,,the studio's own: assembly for the processor
 0x002B5D00,304,sceSifResetIop,,"Sony, C library, GCC"
 0x002B5E30,72,sceSifSyncIop,,"Sony, C library, GCC"
 0x002B5E78,256,sceSifRebootIop,,"Sony, C library, GCC"
